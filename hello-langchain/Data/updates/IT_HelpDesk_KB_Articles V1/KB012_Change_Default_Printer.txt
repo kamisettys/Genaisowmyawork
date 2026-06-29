@@ -1,0 +1,31 @@
+Title: Changing Your Default Printer
+
+Summary:
+This article explains how to set or change your default printer in Windows. Setting the correct default printer helps avoid print routing issues.
+
+Applies To:
+- Windows 10/11 devices
+- Network and local printers
+
+Steps:
+1. Open the Start Menu and select Settings.
+2. Click "Devices."
+3. Select "Printers & Scanners."
+4. Turn off "Let Windows manage my default printer" if enabled.
+5. Scroll to the list of installed printers.
+6. Select the printer you want to set as default.
+7. Click "Manage."
+8. Click "Set as Default."
+
+Troubleshooting:
+- If the printer does not appear, reinstall it using "Add a Printer."
+- If the wrong printer keeps becoming default, disable Windows auto‑management.
+- If print jobs route incorrectly, clear the print queue and restart the Print Spooler.
+
+Advanced Notes:
+- Remote users must connect to VPN before accessing network printers.
+- Some printers require updated drivers from Software Center.
+
+Related Articles:
+- KB008: Printer Not Working
+- KB020: Clearing the Print Queue

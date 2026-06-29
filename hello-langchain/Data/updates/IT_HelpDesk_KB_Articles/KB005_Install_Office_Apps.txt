@@ -1,0 +1,11 @@
+Title: Installing Microsoft Office Apps
+
+Steps:
+1. Go to https://portal.office.com
+2. Sign in.
+3. Click Install Office.
+4. Run the installer.
+5. Follow on-screen instructions.
+
+Troubleshooting:
+- Uninstall older Office versions before installing.

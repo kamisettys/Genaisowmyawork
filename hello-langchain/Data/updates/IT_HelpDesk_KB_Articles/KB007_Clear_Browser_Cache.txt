@@ -1,0 +1,13 @@
+Title: Clearing Browser Cache
+
+Steps:
+1. Open browser settings.
+2. Select Privacy & Security.
+3. Click Clear Browsing Data.
+4. Select Cache and Cookies.
+5. Click Clear.
+
+Supported Browsers:
+- Edge
+- Chrome
+- Firefox

@@ -1,0 +1,40 @@
+Title: Troubleshooting Printer Issues
+
+Steps:
+1. Check printer power.
+2. Ensure you're connected to the correct network.
+3. Restart the Print Spooler service.
+4. Reinstall the printer driver.
+
+Troubleshooting:
+- Clear print queue if jobs are stuck.
+Title: Troubleshooting Printer Issues
+
+Summary:
+This article provides steps to resolve common printer issues such as offline status, stuck print jobs, or driver problems.
+
+Applies To:
+- Network printers
+- Local USB printers
+
+Steps:
+1. Ensure the printer is powered on.
+2. Verify you are connected to the correct network.
+3. Restart the Print Spooler service:
+   - Open Services
+   - Locate "Print Spooler"
+   - Click Restart
+4. Clear the print queue:
+   - Open Devices and Printers
+   - Right-click the printer
+   - Select "See what's printing"
+   - Cancel all jobs
+5. Reinstall the printer driver if needed.
+
+Troubleshooting:
+- If the printer shows "offline," remove and re-add it.
+- Check for paper jams or low toner.
+- Ensure the printer is not paused.
+
+Related Articles:
+- KB020: Clearing the Print Queue

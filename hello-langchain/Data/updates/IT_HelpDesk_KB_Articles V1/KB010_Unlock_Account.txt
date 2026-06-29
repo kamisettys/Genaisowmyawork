@@ -1,0 +1,23 @@
+Title: Unlocking Your Account
+
+Summary:
+This article explains how to unlock your account if it becomes locked due to multiple failed login attempts.
+
+Applies To:
+- All employees and contractors
+- Windows and Microsoft 365 accounts
+
+Steps:
+1. Wait 15 minutes for the automatic unlock.
+2. If you cannot wait, reset your password using SSPR:
+   https://passwordreset.microsoftonline.com
+3. Log in again using your new password.
+4. If the issue persists, contact the IT Helpdesk.
+
+Troubleshooting:
+- Repeated failed attempts may trigger additional lockouts.
+- Ensure Caps Lock is not enabled.
+- If MFA fails, reset your MFA device.
+
+Related Articles:
+- KB001: Resetting Your Windows Password

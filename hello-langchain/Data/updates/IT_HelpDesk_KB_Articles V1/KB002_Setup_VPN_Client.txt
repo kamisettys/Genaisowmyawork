@@ -1,0 +1,47 @@
+Title: Installing and Connecting to the Corporate VPN
+
+Steps:
+1. Open Software Center.
+2. Search for "Corporate VPN Client."
+3. Click Install.
+4. Open the VPN app and enter your username.
+5. Authenticate using MFA.
+6. Click Connect.
+
+Troubleshooting:
+- Ensure internet access before connecting.
+- Restart the VPN service if connection fails.
+Title: Installing and Connecting to the Corporate VPN
+
+Summary:
+This article provides steps to install and connect to the corporate VPN client, required for accessing internal systems while working remotely.
+
+Applies To:
+- Windows 10/11 devices
+- Remote employees
+- Corporate VPN users
+
+Installation Steps:
+1. Open the Start Menu and search for "Software Center."
+2. Launch Software Center.
+3. Navigate to the Applications tab.
+4. Locate "Corporate VPN Client."
+5. Click Install and wait for the installation to complete.
+
+Connection Steps:
+1. Open the VPN application from the Start Menu.
+2. Enter your company username (email format).
+3. Click Connect.
+4. Complete MFA verification when prompted.
+5. Wait for the VPN status to show "Connected."
+
+Troubleshooting:
+- Ensure you have an active internet connection before connecting.
+- Restart the VPN service if connection fails.
+- If you receive an authentication error, reset your password and try again.
+- If the VPN disconnects frequently, switch networks or restart your router.
+
+Related Articles:
+- KB001: Resetting Your Windows Password
+- KB016: Connecting to Remote Desktop
+

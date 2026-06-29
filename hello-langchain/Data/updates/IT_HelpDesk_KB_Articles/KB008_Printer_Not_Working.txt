@@ -1,0 +1,10 @@
+Title: Troubleshooting Printer Issues
+
+Steps:
+1. Check printer power.
+2. Ensure you're connected to the correct network.
+3. Restart the Print Spooler service.
+4. Reinstall the printer driver.
+
+Troubleshooting:
+- Clear print queue if jobs are stuck.

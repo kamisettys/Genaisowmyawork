@@ -1,0 +1,33 @@
+Title: Mapping a Network Drive
+
+Steps:
+1. Open File Explorer.
+2. Click This PC > Map Network Drive.
+3. Enter the path: \\server\share
+4. Check "Reconnect at sign-in."
+5. Click Finish.
+Title: Mapping a Network Drive
+
+Summary:
+This article explains how to map a shared network drive for accessing shared files and folders.
+
+Applies To:
+- Windows 10/11 devices
+- File server shares
+
+Steps:
+1. Open File Explorer.
+2. Click "This PC."
+3. Select "Map Network Drive."
+4. Choose a drive letter.
+5. Enter the path: \\server\share
+6. Check "Reconnect at sign-in."
+7. Click Finish.
+
+Troubleshooting:
+- Ensure VPN is connected if working remotely.
+- If you receive "Access Denied," request permissions from IT.
+- If the drive disconnects, disable power-saving mode for network adapters.
+
+Related Articles:
+- KB027: Access Denied to Shared Folder

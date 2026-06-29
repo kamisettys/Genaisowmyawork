@@ -1,0 +1,8 @@
+Title: Mapping a Network Drive
+
+Steps:
+1. Open File Explorer.
+2. Click This PC > Map Network Drive.
+3. Enter the path: \\server\share
+4. Check "Reconnect at sign-in."
+5. Click Finish.

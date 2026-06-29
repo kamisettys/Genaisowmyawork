@@ -1,0 +1,8 @@
+Title: Unlocking Your Account
+
+Summary:
+This article explains how to unlock your account if it becomes locked due to multiple failed login attempts.
+
+Applies To:
+- All employees and contractors
+- Windows and Microsoft 365 accounts

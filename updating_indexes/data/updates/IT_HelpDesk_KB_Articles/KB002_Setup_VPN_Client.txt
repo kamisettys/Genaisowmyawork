@@ -1,0 +1,14 @@
+Title: Installing and Connecting to the Corporate VPN
+
+Steps:
+1. Open Software Center.
+2. Search for "Corporate VPN Client."
+3. Click Install.
+4. Open the VPN app and enter your username.
+5. Authenticate using MFA.
+6. Click Connect.
+
+Troubleshooting:
+- Ensure internet access before connecting.
+- Restart the VPN service if connection fails.
+

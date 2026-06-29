@@ -1,0 +1,38 @@
+Title: Setting Up Multi-Factor Authentication (MFA)
+
+Steps:
+1. Visit https://aka.ms/mfasetup
+2. Sign in with your company email.
+3. Select "Add Method."
+4. Choose "Authenticator App."
+5. Scan the QR code.
+6. Approve the test notification.
+
+Troubleshooting:
+- Ensure your phone time is set to automatic.
+Title: Setting Up Multi-Factor Authentication (MFA)
+
+Summary:
+This article explains how to enroll in MFA using the Microsoft Authenticator app. MFA is required for secure access to company resources.
+
+Applies To:
+- All employees and contractors
+- Microsoft 365 accounts
+
+Steps:
+1. Visit https://aka.ms/mfasetup
+2. Sign in with your company email and password.
+3. Select "Add Method."
+4. Choose "Authenticator App."
+5. Install Microsoft Authenticator from the App Store or Google Play.
+6. Open the app and select "Add Account."
+7. Scan the QR code displayed on your computer.
+8. Approve the test notification to complete setup.
+
+Troubleshooting:
+- Ensure your phone time is set to automatic.
+- If you replace your phone, contact IT to reset your MFA registration.
+- If notifications do not appear, enable push notifications for the app.
+
+Related Articles:
+- KB030: Resetting MFA Device

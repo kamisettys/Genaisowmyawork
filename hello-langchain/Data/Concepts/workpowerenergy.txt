@@ -1,0 +1,206 @@
+
+3. WORK, ENERGY, AND POWER — Two‑Paragraph Explanation
+Work is done when a force causes an object to move in the direction of the force. If there is no displacement, no work is done, even if force is applied. The amount of work depends on the magnitude of the force, the distance moved, and the angle between force and displacement. Energy is the capacity to do work, and it exists in many forms such as kinetic energy (energy of motion) and potential energy (energy due to position). The law of conservation of energy states that energy cannot be created or destroyed, only transformed from one form to another.
+
+Power is the rate at which work is done. A machine or person with higher power can do the same amount of work in less time. Electrical appliances are rated in watts or kilowatts to show how much power they consume. Energy transformations occur everywhere—for example, a fan converts electrical energy into mechanical energy, and a torch converts chemical energy into light. Understanding work, energy, and power helps explain how machines operate, how energy is used in daily life, and how efficiency can be improved.
+Work, energy, and power are closely related concepts in physics.
+
+Work is said to be done when a force causes displacement in an object.
+
+If there is no displacement, no work is done, even if force is applied.
+
+The formula for work is: Work = Force × Displacement × cos(θ).
+
+Here, θ is the angle between the force and displacement.
+
+Work is a scalar quantity.
+
+The SI unit of work is the joule (J).
+
+One joule is the work done when a force of 1 newton moves an object by 1 meter.
+
+If force and displacement are in the same direction, work is positive.
+
+If force and displacement are in opposite directions, work is negative.
+
+If force is perpendicular to displacement, work done is zero.
+
+For example, carrying a bag while walking does no work on the bag.
+
+Energy is the capacity to do work.
+
+Energy exists in many forms such as kinetic, potential, heat, and chemical energy.
+
+The SI unit of energy is also the joule (J).
+
+Energy can neither be created nor destroyed.
+
+It can only be transformed from one form to another.
+
+This is known as the law of conservation of energy.
+
+Kinetic energy is the energy possessed by a moving object.
+
+The formula for kinetic energy is: KE = ½mv².
+
+Here, m is mass and v is velocity.
+
+Kinetic energy increases with speed.
+
+Kinetic energy also increases with mass.
+
+Potential energy is the energy stored in an object due to its position or state.
+
+Gravitational potential energy depends on height.
+
+The formula for potential energy is: PE = mgh.
+
+Here, g is acceleration due to gravity.
+
+The higher an object is lifted, the more potential energy it has.
+
+When an object falls, potential energy converts into kinetic energy.
+
+At the highest point, potential energy is maximum.
+
+At the lowest point, kinetic energy is maximum.
+
+This conversion shows conservation of mechanical energy.
+
+Mechanical energy is the sum of kinetic and potential energy.
+
+Mechanical energy remains constant if no external force acts.
+
+Power is the rate at which work is done.
+
+The formula for power is: Power = Work / Time.
+
+Power is a scalar quantity.
+
+The SI unit of power is the watt (W).
+
+One watt is one joule of work done per second.
+
+Larger units include kilowatt (kW) and megawatt (MW).
+
+One kilowatt equals 1000 watts.
+
+One megawatt equals one million watts.
+
+Power can also be expressed using force and velocity.
+
+The formula is: Power = Force × Velocity.
+
+A machine with higher power can do work faster.
+
+Power does not tell how much work is done, only how fast it is done.
+
+The commercial unit of electrical energy is the kilowatt-hour (kWh).
+
+One kilowatt-hour is the energy consumed by a 1 kW device in 1 hour.
+
+One kWh equals 3.6 × 10⁶ joules.
+
+Work done against gravity depends on height.
+
+Work done against friction depends on distance.
+
+Machines help make work easier.
+
+Machines do not reduce the amount of work done.
+
+They reduce the effort needed to do the work.
+
+Simple machines include levers, pulleys, and inclined planes.
+
+Efficiency is the ratio of useful work output to total work input.
+
+Efficiency is always less than 100% due to energy losses.
+
+Most energy losses occur due to friction.
+
+Reducing friction increases efficiency.
+
+Energy exists in many forms in daily life.
+
+Chemical energy is stored in food and fuels.
+
+Electrical energy powers appliances.
+
+Solar energy comes from the Sun.
+
+Wind energy is produced by moving air.
+
+Hydroelectric energy is produced by flowing water.
+
+Nuclear energy comes from atomic reactions.
+
+Sound energy is produced by vibrating objects.
+
+Heat energy flows from hot objects to cold objects.
+
+Light energy enables us to see.
+
+Energy transformations occur everywhere.
+
+A torch converts chemical energy into light energy.
+
+A fan converts electrical energy into mechanical energy.
+
+A car engine converts chemical energy into kinetic energy.
+
+Plants convert solar energy into chemical energy through photosynthesis.
+
+A battery converts chemical energy into electrical energy.
+
+A loudspeaker converts electrical energy into sound energy.
+
+Energy transformations are essential for machines to work.
+
+Work done by a constant force is easy to calculate.
+
+Work done by a variable force requires more advanced methods.
+
+In Class 10, we focus on constant forces.
+
+Work is zero if displacement is zero.
+
+Work is zero if force is perpendicular to displacement.
+
+Work is maximum when force and displacement are in the same direction.
+
+Negative work reduces the energy of an object.
+
+Positive work increases the energy of an object.
+
+Power determines how quickly work is completed.
+
+A person climbing stairs slowly does the same work as someone climbing fast.
+
+But the faster person has more power.
+
+Energy is required for all physical activities.
+
+Even thinking requires energy.
+
+Machines are designed to use energy efficiently.
+
+Energy conservation is important for sustainability.
+
+Using energy wisely reduces environmental impact.
+
+Renewable energy sources help reduce pollution.
+
+Work, energy, and power are used in engineering and technology.
+
+These concepts help design vehicles, buildings, and machines.
+
+They are also used in sports science and biomechanics.
+
+Understanding these concepts helps explain everyday phenomena.
+
+Work, energy, and power form a foundation for advanced physics.
+
+These ideas help students understand motion, heat, electricity, and more.
+
+Work, energy, and power are essential topics in Class 10 Physics.

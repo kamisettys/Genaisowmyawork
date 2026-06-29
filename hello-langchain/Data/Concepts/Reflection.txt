@@ -1,0 +1,205 @@
+
+4. LIGHT: REFLECTION — Two‑Paragraph Explanation
+Reflection is the process by which light bounces off a surface. When a ray of light strikes a smooth surface like a mirror, it returns to the same medium, forming an image. The incident ray, reflected ray, and normal all lie in the same plane. Reflection follows two laws: the angle of incidence equals the angle of reflection, and all rays involved lie in one plane. Plane mirrors form virtual, upright, and laterally inverted images that appear behind the mirror at the same distance as the object.
+
+Spherical mirrors—concave and convex—reflect light differently. Concave mirrors can form real or virtual images depending on the object's position, while convex mirrors always form virtual, smaller images with a wider field of view. These properties make concave mirrors useful in headlights and shaving mirrors, and convex mirrors useful in vehicle side mirrors. Reflection is essential in designing optical devices such as periscopes, telescopes, and solar cookers. It forms the basis for understanding how light behaves at surfaces and how images are formed.
+Light is a form of energy that enables us to see objects.
+
+Light travels in straight lines in a medium.
+
+The phenomenon of light bouncing back from a surface is called reflection.
+
+Reflection occurs when light strikes a smooth, polished surface like a mirror.
+
+The surface that reflects light is called a reflecting surface.
+
+The ray of light that strikes the surface is called the incident ray.
+
+The ray of light that bounces off the surface is called the reflected ray.
+
+The point where the incident ray meets the surface is called the point of incidence.
+
+A line drawn perpendicular to the surface at the point of incidence is called the normal.
+
+The angle between the incident ray and the normal is called the angle of incidence.
+
+The angle between the reflected ray and the normal is called the angle of reflection.
+
+Reflection follows two important laws.
+
+Law 1: The angle of incidence is equal to the angle of reflection.
+
+Law 2: The incident ray, the normal, and the reflected ray all lie in the same plane.
+
+These laws apply to all types of reflecting surfaces.
+
+Mirrors are the most common reflecting surfaces.
+
+A plane mirror is a flat mirror.
+
+Plane mirrors form virtual images.
+
+A virtual image cannot be obtained on a screen.
+
+The image formed by a plane mirror is upright.
+
+The image is of the same size as the object.
+
+The image is laterally inverted.
+
+Lateral inversion means left appears right and right appears left.
+
+The distance of the image behind the mirror equals the distance of the object in front of it.
+
+Plane mirrors are used in dressing mirrors and periscopes.
+
+A spherical mirror is a mirror whose surface is part of a sphere.
+
+Spherical mirrors are of two types: concave and convex.
+
+A concave mirror curves inward like the inside of a bowl.
+
+A convex mirror curves outward like the back of a spoon.
+
+The center of the sphere of which the mirror is a part is called the center of curvature (C).
+
+The midpoint of the mirror’s surface is called the pole (P).
+
+The radius of the sphere is called the radius of curvature (R).
+
+Half of the radius of curvature is called the focal length (f).
+
+The point where parallel rays converge or appear to diverge is called the focus (F).
+
+For concave mirrors, the focus is real and lies in front of the mirror.
+
+For convex mirrors, the focus is virtual and lies behind the mirror.
+
+Light rays follow predictable paths when they strike spherical mirrors.
+
+A ray parallel to the principal axis passes through the focus after reflection.
+
+A ray passing through the focus becomes parallel to the principal axis after reflection.
+
+A ray passing through the center of curvature reflects back along the same path.
+
+A ray striking the pole reflects symmetrically.
+
+These rules help us draw ray diagrams.
+
+Ray diagrams show how images are formed by mirrors.
+
+Concave mirrors can form real or virtual images.
+
+Real images can be obtained on a screen.
+
+Virtual images cannot be obtained on a screen.
+
+Concave mirrors form different types of images depending on object position.
+
+When the object is at infinity, the image is formed at the focus.
+
+When the object is beyond C, the image is real, inverted, and smaller.
+
+When the object is at C, the image is real, inverted, and same size.
+
+When the object is between C and F, the image is real, inverted, and larger.
+
+When the object is at F, the image is formed at infinity.
+
+When the object is between F and P, the image is virtual, upright, and enlarged.
+
+Concave mirrors are used in shaving mirrors and headlights.
+
+Convex mirrors always form virtual images.
+
+The image formed by a convex mirror is always upright.
+
+The image is always smaller than the object.
+
+The image is formed behind the mirror.
+
+Convex mirrors provide a wider field of view.
+
+This is why they are used in vehicle side mirrors.
+
+Reflection helps us understand how light behaves.
+
+Reflection is used in optical instruments.
+
+Periscopes use plane mirrors to see over obstacles.
+
+Kaleidoscopes use multiple reflections to create patterns.
+
+Solar cookers use concave mirrors to focus sunlight.
+
+Telescopes use mirrors to collect light from distant objects.
+
+Reflection is also used in scanners and projectors.
+
+Reflection helps in designing lighting systems.
+
+Reflection is used in road safety devices like reflectors.
+
+Reflectors bounce back light toward its source.
+
+Reflection is used in photography and cinematography.
+
+Reflection is used in laser systems.
+
+Reflection is used in medical instruments like ophthalmoscopes.
+
+Reflection helps us understand image formation.
+
+Reflection explains why we see ourselves in mirrors.
+
+Reflection explains why shiny surfaces appear bright.
+
+Reflection explains how light behaves at boundaries.
+
+Reflection is predictable and follows strict laws.
+
+These laws help us solve numerical problems.
+
+The mirror formula relates object distance, image distance, and focal length.
+
+The mirror formula is: 1/f = 1/v + 1/u.
+
+Here, f is focal length.
+
+v is image distance.
+
+u is object distance.
+
+Sign conventions are used to apply the mirror formula.
+
+Distances measured against the direction of light are negative.
+
+Distances measured in the direction of light are positive.
+
+Heights above the principal axis are positive.
+
+Heights below the principal axis are negative.
+
+Using sign conventions ensures correct results.
+
+Magnification tells how big or small an image is.
+
+Magnification = height of image / height of object.
+
+Magnification can be positive or negative.
+
+Positive magnification means the image is upright.
+
+Negative magnification means the image is inverted.
+
+Concave mirrors can have magnification greater or less than 1.
+
+Convex mirrors always have magnification less than 1.
+
+Reflection is a fundamental concept in optics.
+
+Understanding reflection helps in studying refraction and lenses.
+
+Reflection is essential for understanding how optical devices work.
+

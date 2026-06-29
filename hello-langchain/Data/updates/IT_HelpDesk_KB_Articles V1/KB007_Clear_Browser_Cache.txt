@@ -1,0 +1,39 @@
+Title: Clearing Browser Cache
+
+Steps:
+1. Open browser settings.
+2. Select Privacy & Security.
+3. Click Clear Browsing Data.
+4. Select Cache and Cookies.
+5. Click Clear.
+
+Supported Browsers:
+- Edge
+- Chrome
+- Firefox
+Title: Clearing Browser Cache
+
+Summary:
+This article explains how to clear cached files and cookies from your browser to resolve loading issues.
+
+Applies To:
+- Microsoft Edge
+- Google Chrome
+- Mozilla Firefox
+
+Steps:
+1. Open your browser.
+2. Go to Settings > Privacy & Security.
+3. Select "Clear Browsing Data."
+4. Choose:
+   - Cached images and files
+   - Cookies and site data
+5. Click Clear.
+
+Troubleshooting:
+- Restart the browser after clearing cache.
+- If issues persist, try Incognito/Private mode.
+- Disable browser extensions that may interfere.
+
+Related Articles:
+- KB014: Teams Not Loading

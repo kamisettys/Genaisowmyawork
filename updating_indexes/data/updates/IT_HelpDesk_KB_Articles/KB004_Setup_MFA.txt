@@ -1,0 +1,12 @@
+Title: Setting Up Multi-Factor Authentication (MFA)
+
+Steps:
+1. Visit https://aka.ms/mfasetup
+2. Sign in with your company email.
+3. Select "Add Method."
+4. Choose "Authenticator App."
+5. Scan the QR code.
+6. Approve the test notification.
+
+Troubleshooting:
+- Ensure your phone time is set to automatic.

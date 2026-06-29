@@ -1,0 +1,18 @@
+[project]
+name = "basic-pypdf"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "langchain>=1.3.4",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.4.0",
+    "langchain-google-vertexai>=3.2.4",
+    "layoutparser>=0.3.4",
+    "opencv-python>=4.13.0.92",
+    "pillow>=12.2.0",
+    "pypdf>=6.13.1",
+    "unstructured-inference>=1.6.11",
+]

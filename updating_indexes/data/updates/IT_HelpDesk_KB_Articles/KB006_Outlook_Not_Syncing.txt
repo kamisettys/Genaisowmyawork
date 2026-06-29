@@ -1,0 +1,10 @@
+Title: Fixing Outlook Sync Issues
+
+Steps:
+1. Restart Outlook.
+2. Check internet connection.
+3. Click Send/Receive > Update Folder.
+4. Re-add your account if needed.
+
+Troubleshooting:
+- Large mailboxes may sync slowly.

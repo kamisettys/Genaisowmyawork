@@ -1,0 +1,35 @@
+Title: Fixing Outlook Sync Issues
+
+Steps:
+1. Restart Outlook.
+2. Check internet connection.
+3. Click Send/Receive > Update Folder.
+4. Re-add your account if needed.
+
+Troubleshooting:
+- Large mailboxes may sync slowly.
+Title: Fixing Outlook Sync Issues
+
+Summary:
+This article provides steps to resolve issues where Outlook is not syncing emails, calendar items, or contacts.
+
+Applies To:
+- Outlook Desktop App
+- Microsoft 365 mailboxes
+
+Steps:
+1. Restart Outlook.
+2. Verify your internet connection.
+3. Click Send/Receive > Update Folder.
+4. Check if your mailbox is full.
+5. Remove and re-add your email account:
+   - File > Account Settings > Remove
+   - Add Account > Enter email > Sign in
+
+Troubleshooting:
+- Large mailboxes may sync slowly.
+- Cached mode may need to be disabled temporarily.
+- If Outlook crashes, run "Outlook /safe" from Run dialog.
+
+Related Articles:
+- KB013: Email Not Sending

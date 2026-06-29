@@ -1,0 +1,39 @@
+Title: Connecting to Office Wi-Fi
+
+Steps:
+1. Open Wi-Fi settings.
+2. Select "Corp-Secure."
+3. Enter your username and password.
+4. Accept the certificate prompt.
+5. Confirm connection.
+
+Troubleshooting:
+- Forget the network and reconnect if authentication fails.
+Title: Connecting to Office Wi-Fi
+
+Summary:
+This article explains how to connect to the secure corporate Wi-Fi network while onsite.
+
+Applies To:
+- All employees and guests
+- Laptops, tablets, and mobile devices
+
+Steps:
+1. Open Wi-Fi settings on your device.
+2. Select the network named "Corp-Secure."
+3. Enter your company username and password.
+4. Accept the security certificate if prompted.
+5. Wait for the connection to complete.
+
+Guest Wi-Fi:
+- Select "Corp-Guest."
+- Enter your email address.
+- Accept the terms and conditions.
+
+Troubleshooting:
+- If authentication fails, forget the network and reconnect.
+- Ensure your system time is correct; incorrect time may cause certificate errors.
+- If Wi-Fi is slow, move closer to an access point.
+
+Related Articles:
+- KB046: Connecting to Guest Wi-Fi

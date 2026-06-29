@@ -1,0 +1,35 @@
+Title: Installing Microsoft Office Apps
+
+Steps:
+1. Go to https://portal.office.com
+2. Sign in.
+3. Click Install Office.
+4. Run the installer.
+5. Follow on-screen instructions.
+
+Troubleshooting:
+- Uninstall older Office versions before installing.
+Title: Installing Microsoft Office Apps
+
+Summary:
+This article explains how to install Microsoft Office applications such as Word, Excel, PowerPoint, and Outlook.
+
+Applies To:
+- Windows and macOS devices
+- Licensed Microsoft 365 users
+
+Steps:
+1. Go to https://portal.office.com
+2. Sign in using your company email and password.
+3. Click the "Install Office" button.
+4. Select "Office 365 Apps."
+5. Run the installer and follow on-screen instructions.
+6. After installation, open any Office app and sign in.
+
+Troubleshooting:
+- Uninstall older Office versions before installing.
+- Ensure your device has at least 4GB free disk space.
+- If activation fails, sign out and sign back in.
+
+Related Articles:
+- KB013: Email Not Sending
